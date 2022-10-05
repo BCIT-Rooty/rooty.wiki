@@ -2,6 +2,8 @@ Figma Design File: https://www.figma.com/file/eqHHWZqhVY4ZZGviUilmrn/Rooty---Pro
 
 Figjam Mood Board: https://www.figma.com/file/IdZlWMRPIFsVcx51Ljb4kj/Rooty-BCIT
 
+Trello https://trello.com/invite/b/NmkWtjho/c5499e636e785cf9d830c359d9d4161d/rooty
+
 ## Purpose of App
 
 Designed to help low-income BCIT students to offer their professional skills to other BCIT students to freelance/tutor in exchange for money, credit for your work (add to your portfolio/resume), and/or exchange of equal service (instead of getting paid, you can ask your client if there is a freelancing/skill they can give you).
